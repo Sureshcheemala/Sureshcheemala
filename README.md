@@ -1,26 +1,65 @@
 # Suresh Cheemala
 
-I build Java and Spring Boot services, React web apps, and React Native mobile apps. I’m especially interested in how applications handle permissions, background work, and unreliable connections.
+**Java full-stack developer** · Spring Boot, React and React Native
 
-[Portfolio](https://sureshcheemala.github.io/) · [LinkedIn](https://www.linkedin.com/in/sureshcheemala/)
+I build APIs for multi-user applications and mobile tools that keep working when plans change. I’m interested in backend and full-stack software engineering roles.
+
+[Résumé (PDF)](https://sureshcheemala.github.io/Suresh-Cheemala-Resume.pdf) · [Portfolio](https://sureshcheemala.github.io/) · [LinkedIn](https://www.linkedin.com/in/sureshcheemala/) · [Credentials](https://sureshcheemala.github.io/#credentials)
+
+| Backend engineering | Mobile development | Application security |
+| --- | --- | --- |
+| **41 REST endpoints** across six Spring Boot services | **Top 200** in TCS Zeta Innovate with Daymark Offline | **Top 8%** on TryHackMe in August 2026 |
 
 ## Selected projects
 
 ### [FounderLink](https://github.com/Sureshcheemala/founderlink-ci-cd) · Startup collaboration and investment
 
-I built **41 REST endpoints across six Spring Boot services** for workflows including startup approvals, investment requests, and team invitations. Spring Security and JWT enforce permissions for four user roles. RabbitMQ lets the services send notifications without making users wait for delivery.
+Founders can invite teammates and review investment requests. I used Spring Security and JWT to enforce permissions for four roles. RabbitMQ handles notifications asynchronously so users don’t have to wait for delivery.
 
-The React frontend calls a Spring Cloud Gateway. GitHub Actions builds Docker images for deployment to an Azure VM.
+<details>
+<summary>View the request and notification flow</summary>
+
+```mermaid
+flowchart LR
+    A[React client] --> B[Spring Cloud Gateway]
+    B --> C[Auth and users]
+    B --> D[Startups and teams]
+    B --> E[Investments]
+    D --> F[(RabbitMQ)]
+    E --> F
+    F --> G[Notifications]
+```
+
+The diagram groups related services. Eureka handles discovery, and the Spring Cloud Config Server supplies configuration. GitHub Actions publishes Docker images for deployment to an Azure VM.
+
+</details>
+
+[API gateway](https://github.com/Sureshcheemala/founderlink-ci-cd/tree/main/founderlink-api-gateway) · [Investment service](https://github.com/Sureshcheemala/founderlink-ci-cd/tree/main/founderlink-investment-service) · [CI/CD workflows](https://github.com/Sureshcheemala/founderlink-ci-cd/actions)
 
 ### [Daymark](https://github.com/Sureshcheemala/todo-app-react-native) · Mobile task planning
 
-I built a React Native planner with TypeScript, an Express API, and MongoDB. Users can set deadlines and priorities, schedule Android reminders, and manage their own tasks through authenticated sessions.
+I built a React Native planner with Android reminders and an Express API that limits each user to their own tasks. MongoDB stores accounts, sessions and tasks.
 
-**Daymark Offline** is a separate scheduler that reached the **Top 200 in TCS Zeta Innovate**. It stores tasks in SQLite and fits interrupted work around fixed commitments. I wrote 23 Jest tests for cases such as overlapping tasks and equal priorities.
+**Daymark Offline** is a separate SQLite scheduler. It fits interrupted tasks around fixed commitments. I wrote 23 Jest tests for overlaps, time boundaries and tie-breaking.
 
 ### [BrandSentinel](https://github.com/Sureshcheemala/brandsentinel) · Content review
 
-I built a Python tool that checks drafts against brand guidelines. Each finding cites the rule or fact behind it, so reviewers can decide whether to accept a suggested edit. The test suite covers the review engine, API, and language model integration.
+My Python review tool checks drafts against brand guidelines. It cites the rule behind each finding and leaves editing decisions to the reviewer. [Explore the tests](https://github.com/Sureshcheemala/brandsentinel/tree/main/tests).
+
+## Technical skills
+
+| Area | Tools |
+| --- | --- |
+| Backend | Java, Spring Boot, Spring Cloud, Spring Security, Python, Express |
+| Web and mobile | TypeScript, React, React Native, Jest |
+| Data and messaging | MySQL, MongoDB, SQLite, RabbitMQ |
+| Delivery | Docker Compose, GitHub Actions, Azure VMs |
+
+## Certifications
+
+- [IBM DevOps and Software Engineering · Verify on Coursera](https://coursera.org/verify/professional-cert/IB4L7X09TUE0)
+- IBM Junior Cybersecurity Analyst
+- HackerRank Software Engineer, Software Engineer Intern and Java (Basic)
 
 ## Background
 
