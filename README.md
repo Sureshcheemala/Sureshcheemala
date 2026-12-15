@@ -46,9 +46,14 @@ I built a React Native planner with Android reminders and an Express API that li
 
 My Python review tool checks drafts against brand guidelines. It cites the rule behind each finding and leaves editing decisions to the reviewer. [Explore the tests](https://github.com/Sureshcheemala/brandsentinel/tree/main/tests).
 
+<details>
+<summary>See a draft review and the approval workflow</summary>
+
 [![BrandSentinel review screen with highlighted findings and suggested edits](https://github.com/Sureshcheemala/brandsentinel/blob/main/docs/screenshots/03_findings.png?raw=true)](https://github.com/Sureshcheemala/brandsentinel/blob/main/docs/screenshots/03_findings.png)
 
 [View the approval screen](https://github.com/Sureshcheemala/brandsentinel/blob/main/docs/screenshots/06_approved.png) · [Browse demo screenshots](https://github.com/Sureshcheemala/brandsentinel/tree/main/docs/screenshots)
+
+</details>
 
 ## Technical skills
 
