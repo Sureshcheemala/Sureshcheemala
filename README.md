@@ -1,22 +1,30 @@
 # Suresh Cheemala
 
-I build backend services with Java and Spring Boot and connect them to web and mobile apps. My projects explore how services communicate, how users control their data, and how code gets from a commit to a running application.
+I build Java and Spring Boot services, React web apps, and React Native mobile apps. I’m especially interested in how applications handle permissions, background work, and unreliable connections.
 
-[Portfolio](https://sureshcheemala.github.io/)
+[Portfolio](https://sureshcheemala.github.io/) · [LinkedIn](https://www.linkedin.com/in/sureshcheemala/)
 
 ## Selected projects
 
-### [FounderLink](https://github.com/Sureshcheemala/founderlink-ci-cd)
-A platform for startup teams and investors. An API gateway routes requests to Spring Boot services for accounts, teams, startups, and investments. GitHub Actions builds container images, and Docker Compose runs the services together.
+### [FounderLink](https://github.com/Sureshcheemala/founderlink-ci-cd) · Startup collaboration and investment
 
-**Java · Spring Boot · MySQL · RabbitMQ · Docker**
+I built **41 REST endpoints across six Spring Boot services** for workflows including startup approvals, investment requests, and team invitations. Spring Security and JWT enforce permissions for four user roles. RabbitMQ lets the services send notifications without making users wait for delivery.
 
-### [Daymark](https://github.com/Sureshcheemala/todo-app-react-native)
-A mobile planner with priorities, due dates, and Android reminders. The Express API limits each user to their own tasks and rotates refresh tokens as sessions renew.
+The React frontend calls a Spring Cloud Gateway. GitHub Actions builds Docker images for deployment to an Azure VM.
 
-**TypeScript · React Native · Express · MongoDB**
+### [Daymark](https://github.com/Sureshcheemala/todo-app-react-native) · Mobile task planning
 
-### [BrandSentinel](https://github.com/Sureshcheemala/brandsentinel)
-A review tool that checks drafts against brand guidelines before publication. Each finding points to the rule or fact behind it so reviewers can evaluate suggested edits and decide what to change.
+I built a React Native planner with TypeScript, an Express API, and MongoDB. Users can set deadlines and priorities, schedule Android reminders, and manage their own tasks through authenticated sessions.
 
-**Python · Standard library · Automated tests**
+**Daymark Offline** is a separate scheduler that reached the **Top 200 in TCS Zeta Innovate**. It stores tasks in SQLite and fits interrupted work around fixed commitments. I wrote 23 Jest tests for cases such as overlapping tasks and equal priorities.
+
+### [BrandSentinel](https://github.com/Sureshcheemala/brandsentinel) · Content review
+
+I built a Python tool that checks drafts against brand guidelines. Each finding cites the rule or fact behind it, so reviewers can decide whether to accept a suggested edit. The test suite covers the review engine, API, and language model integration.
+
+## Background
+
+- **B.Tech in Computer Science and Engineering**, Lovely Professional University, 2026
+- **Java full-stack training**, Capgemini employability program through TestYantra and TopBrains, 2025–2026
+- **Artificial intelligence internship**, InternsElite, 2024
+- **Security practice** — Completed 60+ TryHackMe rooms and ranked in the global top 8% in August 2026. Placed 23rd among more than 200 participants in a university capture-the-flag competition.
