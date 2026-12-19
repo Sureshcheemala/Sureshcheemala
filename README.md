@@ -32,7 +32,7 @@ The diagram groups related services. Eureka handles discovery, and the Spring Cl
 
 </details>
 
-[Try the interactive invitation walkthrough](https://sureshcheemala.github.io/founderlink.html) · [API gateway](https://github.com/Sureshcheemala/founderlink-ci-cd/tree/main/founderlink-api-gateway) · [Investment service](https://github.com/Sureshcheemala/founderlink-ci-cd/tree/main/founderlink-investment-service) · [CI/CD workflows](https://github.com/Sureshcheemala/founderlink-ci-cd/actions)
+[**Launch interactive demo**](https://sureshcheemala.github.io/founderlink/) · [Trace a team invitation](https://sureshcheemala.github.io/founderlink.html) · [API gateway](https://github.com/Sureshcheemala/founderlink-ci-cd/tree/main/founderlink-api-gateway) · [Investment service](https://github.com/Sureshcheemala/founderlink-ci-cd/tree/main/founderlink-investment-service) · [CI/CD workflows](https://github.com/Sureshcheemala/founderlink-ci-cd/actions)
 
 ### [Daymark](https://github.com/Sureshcheemala/todo-app-react-native) · Mobile task planning
 
