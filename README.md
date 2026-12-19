@@ -1,8 +1,6 @@
-# Suresh Cheemala
+[![Suresh Cheemala | Java full-stack developer, Spring Boot, React and microservices](./banner.svg)](https://sureshcheemala.github.io/)
 
-**Java full-stack developer** · Spring Boot, React and React Native
-
-I build APIs for multi-user applications and mobile tools that keep working when plans change. I’m interested in backend and full-stack software engineering roles.
+I’m looking for Java backend and full-stack engineering roles. I build Spring Boot services, React web apps and React Native tools that work offline.
 
 [Résumé (PDF)](https://sureshcheemala.github.io/Suresh-Cheemala-Resume.pdf) · [Portfolio](https://sureshcheemala.github.io/) · [LinkedIn](https://www.linkedin.com/in/sureshcheemala/) · [Credentials](https://sureshcheemala.github.io/#credentials)
 
