@@ -42,6 +42,8 @@ I built a React Native planner with Android reminders and an Express API that li
 
 ### [BrandSentinel](https://github.com/Sureshcheemala/brandsentinel) · Content review
 
+[![Python tests](https://github.com/Sureshcheemala/brandsentinel/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sureshcheemala/brandsentinel/actions/workflows/tests.yml)
+
 My Python review tool checks drafts against brand guidelines. It cites the rule behind each finding and leaves editing decisions to the reviewer. [Explore the tests](https://github.com/Sureshcheemala/brandsentinel/tree/main/tests).
 
 <details>
