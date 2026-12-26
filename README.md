@@ -2,7 +2,7 @@
 
 I’m looking for Java backend and full-stack engineering roles. I build Spring Boot services, React web apps and React Native tools that work offline.
 
-[Résumé (PDF)](https://sureshcheemala.github.io/Suresh-Cheemala-Resume.pdf) · [Portfolio](https://sureshcheemala.github.io/) · [LinkedIn](https://www.linkedin.com/in/sureshcheemala/) · [Credentials](https://sureshcheemala.github.io/#credentials)
+[Résumé (PDF)](https://sureshcheemala.github.io/Suresh-Cheemala-Resume.pdf) · [**Interactive demos**](https://sureshcheemala.github.io/demos/) · [Portfolio](https://sureshcheemala.github.io/) · [LinkedIn](https://www.linkedin.com/in/sureshcheemala/) · [Credentials](https://sureshcheemala.github.io/#credentials)
 
 | Backend engineering | Mobile development | Application security |
 | --- | --- | --- |
