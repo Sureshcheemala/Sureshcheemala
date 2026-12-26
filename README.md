@@ -2,6 +2,10 @@
 
 I’m looking for Java backend and full-stack engineering roles. I build Spring Boot services, React web apps and React Native tools that work offline.
 
+**[1st place · TCS Xplore Xpedition Accelerate Capstone](https://sureshcheemala.github.io/#xpedition)** · Team SEA, December 2026
+
+I was one of seven finalists from 1,200+ aspirants. I opened our winning pitch by explaining how duplicate work and manual data checks slowed software adoption, then helped defend our proposed recovery plan before the jury.
+
 [Résumé (PDF)](https://sureshcheemala.github.io/Suresh-Cheemala-Resume.pdf) · [**Interactive demos**](https://sureshcheemala.github.io/demos/) · [Portfolio](https://sureshcheemala.github.io/) · [LinkedIn](https://www.linkedin.com/in/sureshcheemala/) · [Credentials](https://sureshcheemala.github.io/#credentials)
 
 | Backend engineering | Mobile development | Application security |
